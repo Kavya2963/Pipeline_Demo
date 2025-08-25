@@ -1,0 +1,9 @@
+e
+ZD:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.RazorAssemblyInfo.csutf-8`
+UD:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.AssemblyInfo.csutf-8q
+fD:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8b
+WD:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.GlobalUsings.g.csutf-8:
+1D:\Jenkins\Pipeline_Demo\Pipeline_Demo\Program.csutf-8G
+>D:\Jenkins\Pipeline_Demo\Pipeline_Demo\Pages\Privacy.cshtml.csutf-8E
+<D:\Jenkins\Pipeline_Demo\Pipeline_Demo\Pages\Error.cshtml.csutf-8E
+<D:\Jenkins\Pipeline_Demo\Pipeline_Demo\Pages\Index.cshtml.csutf-8

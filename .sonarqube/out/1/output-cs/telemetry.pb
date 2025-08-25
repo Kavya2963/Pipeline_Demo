@@ -1,0 +1,1 @@
+OR9D:\Jenkins\Pipeline_Demo\PipelineTest\PipelineTest.csproj¢net8.0òCSharp12

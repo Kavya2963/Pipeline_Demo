@@ -1,0 +1,1 @@
+QR;D:\Jenkins\Pipeline_Demo\Pipeline_Demo\Pipeline_Demo.csproj¢net8.0òCSharp12

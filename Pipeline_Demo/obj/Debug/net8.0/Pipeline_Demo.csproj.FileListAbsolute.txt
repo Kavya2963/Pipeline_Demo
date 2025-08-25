@@ -25,9 +25,9 @@ D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\staticwebassets.build.js
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\staticwebassets.build.json.cache
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\staticwebassets.development.json
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.dll
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\refint\Pipeline_Demo.dll
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.pdb
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.genruntimeconfig.cache
 D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\ref\Pipeline_Demo.dll
+D:\Jenkins\Pipeline_Demo\Pipeline_Demo\obj\Debug\net8.0\Pipeline_Demo.sourcelink.json
