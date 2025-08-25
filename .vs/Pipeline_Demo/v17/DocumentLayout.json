@@ -46,7 +46,7 @@
               "RelativeDocumentMoniker": "Pipeline_Demo\\Dockerfile",
               "ToolTip": "D:\\Jenkins\\Pipeline_Demo\\Pipeline_Demo\\Dockerfile",
               "RelativeToolTip": "Pipeline_Demo\\Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-08-25T06:32:50.307Z",
               "EditorCaption": ""
@@ -61,8 +61,7 @@
               "RelativeToolTip": "PipelineTest\\UnitTest1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-25T05:20:12.566Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T05:20:12.566Z"
             },
             {
               "$type": "Document",
